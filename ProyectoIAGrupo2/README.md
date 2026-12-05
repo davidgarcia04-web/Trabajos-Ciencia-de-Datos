@@ -3,13 +3,7 @@
 Proyecto de toma de decisiones con aprendizaje no supervisado sobre la base `ecommerce_taller` (MongoDB Atlas).
 
 ## Integrantes
-- NOMBRE COMPLETO (código)
-<!-- Agrega aquí a los demás integrantes, si los hay -->
-
-## Enlaces
-- 📓 Notebook (HTML, GitHub Pages): https://TU_USUARIO.github.io/TU_REPO/Proyecto_Grupo2_Auditoria.html
-- 🚦 Aplicación (Streamlit): https://TU_APP.streamlit.app/
-- 💻 Repositorio: https://github.com/TU_USUARIO/TU_REPO
+- David Santiago Garcia Zorro 202624752.
 
 ## Estructura
 | Archivo | Descripción |
