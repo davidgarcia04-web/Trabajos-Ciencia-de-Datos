@@ -1064,7 +1064,7 @@
             </p>
             <ul class="card-bullets">
               <li>Consultas NoSQL (<code>taller_consultas.mongodb.js</code>): 40 consultas en niveles bajo, medio, alto y muy alto.</li>
-              <li>Modelos Supervisados (<code>Taller_nosql.ipynb</code>): Random Forest y Gradient Boosting con PyMongo.</li>
+              <li>Modelos Supervisados (<code>Taller_nosql.ipynb</code>): PyMongo, normalización de <code>metodo_pago</code>, Random Forest, Gradient Boosting y <code>GridSearchCV</code>.</li>
               <li>ML No Supervisado (<code>Taller_ML_no_supervisado..ipynb</code>): K-Means (4 clústeres), anomalías e inferencia PCA 2D.</li>
               <li>Apps & Artefactos: <code>app.py</code>, <code>dss_no_supervisado.py</code>, modelos <code>.joblib</code> y guía PDF.</li>
             </ul>
@@ -1077,7 +1077,7 @@
             </div>
           </div>
           <div class="card-footer">
-            <button class="btn btn-primary" onclick="openNoSqlDoc('Taller_nosql.html', 'Taller NoSQL I: MongoDB Atlas & Modelos Supervisados', 'Extracción PyMongo · Random Forest & Gradient Boosting · Streamlit')">
+            <button class="btn btn-primary" onclick="openNoSqlDoc('Taller_nosql.html', 'Taller NoSQL I: MongoDB Atlas & Modelos Supervisados', 'Extracción PyMongo · Normalización metodo_pago · Random Forest & Gradient Boosting')">
               <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16"><path d="M16 8s-3-5.5-8-5.5S0 8 0 8s3 5.5 8 5.5S16 8 16 8zM1.173 8a13.133 13.133 0 0 1 1.66-2.043C4.12 4.668 5.88 3.5 8 3.5c2.12 0 3.879 1.168 5.168 2.457A13.133 13.133 0 0 1 14.828 8c-.058.087-.122.183-.195.288-.335.48-.83 1.12-1.465 1.755C11.879 11.332 10.119 12.5 8 12.5c-2.12 0-3.879-1.168-5.168-2.457A13.134 13.134 0 0 1 1.172 8z"/><path d="M8 5.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM4.5 8a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0z"/></svg>
               Ver Reportes HTML (3)
             </button>
@@ -1199,7 +1199,7 @@
         <div class="viewer-toolbar">
           <div class="viewer-title-group">
             <h2 id="nosql-viewer-title">🍃 Taller NoSQL I: MongoDB Atlas &amp; Modelos Supervisados</h2>
-            <p id="nosql-viewer-sub">Extracción PyMongo · Random Forest &amp; Gradient Boosting · Streamlit</p>
+            <p id="nosql-viewer-sub">Extracción PyMongo · Normalización metodo_pago · Random Forest &amp; Gradient Boosting</p>
           </div>
           <div class="viewer-actions">
             <button class="btn btn-secondary" onclick="reloadIframe('frame-nosql')">
@@ -1212,7 +1212,7 @@
         </div>
         <div class="sub-switcher">
           <span class="doc-strip-label">Vistas HTML disponibles:</span>
-          <button class="sub-tab-btn active" id="sub-nosql-1" onclick="selectNoSqlView('Taller_nosql.html', '🍃 Taller NoSQL I: MongoDB Atlas & Modelos Supervisados', 'Extracción PyMongo · Random Forest & Gradient Boosting · Streamlit', this)">
+          <button class="sub-tab-btn active" id="sub-nosql-1" onclick="selectNoSqlView('Taller_nosql.html', '🍃 Taller NoSQL I: MongoDB Atlas & Modelos Supervisados', 'Extracción PyMongo · Normalización metodo_pago · Random Forest & Gradient Boosting', this)">
             1. Modelos Supervisados (Taller_nosql.html)
           </button>
           <button class="sub-tab-btn" id="sub-nosql-2" onclick="selectNoSqlView('Taller_ML_no_supervisado.html', '📊 Taller NoSQL II: ML No Supervisado (Segmentación & Anomalías)', 'K-Means · Isolation Forest · PCA 2D · Sistema de Soporte a Decisiones (DSS)', this)">
@@ -1508,7 +1508,7 @@
             </tr>
 
             <!-- Talleres NoSQL Files -->
-            <tr data-cat="html" data-text="talleres nosql taller_nosql html reporte modelos supervisados pymongo mongodb">
+            <tr data-cat="html" data-text="talleres nosql taller_nosql html reporte modelos supervisados pymongo mongodb normalizacion">
               <td>
                 <div class="file-name-cell">
                   <span class="file-icon">🌐</span>
@@ -1517,10 +1517,10 @@
               </td>
               <td>Talleres NoSQL</td>
               <td><span class="type-badge type-html">HTML</span></td>
-              <td>87 KB</td>
-              <td>Reporte HTML del notebook de conexión MongoDB Atlas y modelos supervisados.</td>
+              <td>95 KB</td>
+              <td>Reporte HTML del notebook de MongoDB Atlas, normalización de <code>metodo_pago</code> y modelos supervisados.</td>
               <td>
-                <button class="btn btn-outline" onclick="openNoSqlDoc('Taller_nosql.html', '🍃 Taller NoSQL I: MongoDB Atlas & Modelos Supervisados', 'Extracción PyMongo · Random Forest & Gradient Boosting · Streamlit')">Ver en Visor</button>
+                <button class="btn btn-outline" onclick="openNoSqlDoc('Taller_nosql.html', '🍃 Taller NoSQL I: MongoDB Atlas & Modelos Supervisados', 'Extracción PyMongo · Normalización metodo_pago · Random Forest & Gradient Boosting')">Ver en Visor</button>
               </td>
             </tr>
 
@@ -1556,7 +1556,7 @@
               </td>
             </tr>
 
-            <tr data-cat="ipynb" data-text="talleres nosql notebook taller_nosql ipynb pymongo random forest gradient boosting">
+            <tr data-cat="ipynb" data-text="talleres nosql notebook taller_nosql ipynb pymongo random forest gradient boosting normalizacion metodo_pago">
               <td>
                 <div class="file-name-cell">
                   <span class="file-icon">🪐</span>
@@ -1565,8 +1565,8 @@
               </td>
               <td>Talleres NoSQL</td>
               <td><span class="type-badge type-ipynb">IPYNB</span></td>
-              <td>52 KB</td>
-              <td>Cuaderno Jupyter de consultas PyMongo y modelos supervisados.</td>
+              <td>22 KB</td>
+              <td>Cuaderno Jupyter de consultas PyMongo, normalización de categorías y modelos supervisados.</td>
               <td>
                 <a href="talleres%20NoSql/Taller_nosql.ipynb" download class="btn btn-secondary">Descargar</a>
               </td>
@@ -1645,8 +1645,8 @@
               </td>
               <td>Talleres NoSQL</td>
               <td><span class="type-badge type-joblib">JOBLIB</span></td>
-              <td>3.2 KB</td>
-              <td>Artefacto serializado del modelo supervisado y preprocesamiento.</td>
+              <td>3.0 KB</td>
+              <td>Artefacto serializado del modelo supervisado con columnas normalizadas.</td>
               <td>
                 <a href="talleres%20NoSql/modelo_taller.joblib" download class="btn btn-secondary">Descargar</a>
               </td>
