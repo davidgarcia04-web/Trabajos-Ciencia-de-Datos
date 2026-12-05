@@ -13,6 +13,8 @@ import streamlit as st  # Framework principal para construir la aplicación web 
 from pymongo import MongoClient  # Cliente oficial para conectarse a MongoDB Atlas
 from pymongo.errors import PyMongoError  # Captura de excepciones específicas de red o base de datos
 
+from pathlib import Path
+
 # ==============================================================================
 # CONFIGURACIÓN DE PÁGINA Y CONSTANTES
 # ==============================================================================
@@ -28,8 +30,7 @@ st.set_page_config(
 MONGO_URI = "mongodb+srv://estudiante_taller:claseIA@cluster0.wrt7oj0.mongodb.net/"
 DB_NAME = "ecommerce_taller"
 COLLECTION_NAME = "ordenes"
-MODEL_PATH = "modelo_no_supervisado.joblib"  # Archivo generado por el notebook
-
+MODEL_PATH = str(Path(__file__).resolve().parent / "modelo_no_supervisado.joblib")
 
 # ==============================================================================
 # CARGA DE MODELO Y DATOS
