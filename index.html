@@ -861,6 +861,10 @@
           <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 15c4.418 0 8-1.79 8-4V5c0-2.21-3.582-4-8-4S0 2.79 0 5v6c0 2.21 3.582 4 8 4zM8 2c3.866 0 7 1.343 7 3s-3.134 3-7 3-7-1.343-7-3 3.134-3 7-3z"/></svg>
           Talleres NoSQL & ML
         </button>
+        <button class="tab-btn" id="tab-grupo2" onclick="switchTab('grupo2')">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 1 1 4v4c0 3.5 2.9 6.4 7 7 4.1-.6 7-3.5 7-7V4L8 1z"/></svg>
+          Proyecto Grupo 2: Auditoría
+        </button>
         <button class="tab-btn" id="tab-files" onclick="switchTab('files')">
           <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M14 4.5V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2h5.5L14 4.5zm-3 0A1.5 1.5 0 0 1 9.5 3V1H4a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V4.5h-2z"/></svg>
           Explorador de Archivos
@@ -1095,6 +1099,38 @@
           </div>
         </div>
 
+        <!-- Proyecto 5: Grupo 2 · Auditoría y Bloqueo Preventivo de Órdenes -->
+        <div class="project-card">
+          <div class="card-header">
+            <span class="badge-pill badge-nosql">MongoDB Atlas • ML No Supervisado • Streamlit</span>
+            <h4 class="project-title">Proyecto Grupo 2: Gobierno de Datos, Auditoría y Bloqueo Preventivo de Órdenes</h4>
+          </div>
+          <div class="project-card-body">
+            <p class="project-summary">
+              Sistema de soporte a la decisión sobre <code>ecommerce_taller</code>: un ensamble de detección de anomalías clasifica cada orden como Verde, Amarillo o Rojo (aprobación automática, revisión manual o bloqueo preventivo) y cuantifica el monto en riesgo.
+            </p>
+            <ul class="card-bullets">
+              <li>Pipeline de agregación en MongoDB: desviación ítems vs. total, densidad de ítems y velocidad de recompra.</li>
+              <li>Isolation Forest + LOF + DBSCAN, con validación por acuerdo entre algoritmos y estabilidad entre semillas.</li>
+              <li>Reglas de cuarentena de datos y canales / métodos de pago para doble validación.</li>
+              <li>Consola Streamlit con semáforo, explicación por caso y simulación de política.</li>
+            </ul>
+            <div class="tech-stack">
+              <span class="tech-item">MongoDB Atlas</span>
+              <span class="tech-item">Isolation Forest</span>
+              <span class="tech-item">LOF</span>
+              <span class="tech-item">DBSCAN</span>
+              <span class="tech-item">Streamlit</span>
+            </div>
+          </div>
+          <div class="card-footer">
+            <button class="btn btn-primary" onclick="switchTab('grupo2')">Ver Reporte Interactivo</button>
+            <a href="ProyectoIAGrupo2/Proyecto_Grupo2_Auditoria.ipynb" download class="btn btn-secondary">📥 Descargar .ipynb</a>
+            <a href="ProyectoIAGrupo2/Proyecto_Grupo2_Auditoria.html" target="_blank" class="btn btn-outline">↗ Nueva Pestaña</a>
+            <a href="https://proyectoterminado.streamlit.app/" target="_blank" rel="noopener" class="btn btn-primary">🚀 Abrir App (Streamlit)</a>
+          </div>
+        </div>
+
       </div>
 
     </section>
@@ -1240,6 +1276,35 @@
         </div>
         <div class="iframe-wrapper">
           <iframe id="frame-nosql" src="talleres_NoSql/Taller_nosql.html" title="Talleres NoSQL Reporte"></iframe>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- TAB: VIEWER PROYECTO GRUPO 2 -->
+    <section id="view-grupo2" class="view-panel">
+      <div class="viewer-card">
+        <div class="viewer-toolbar">
+          <div class="viewer-title-group">
+            <h2>🛡️ Proyecto Grupo 2: Auditoría y Bloqueo Preventivo de Órdenes</h2>
+            <p>Pipeline MongoDB · Isolation Forest + LOF + DBSCAN · Semáforo de riesgo e impacto</p>
+          </div>
+          <div class="viewer-actions">
+            <button class="btn btn-secondary" onclick="reloadIframe('frame-grupo2')">🔄 Recargar</button>
+            <a href="ProyectoIAGrupo2/Proyecto_Grupo2_Auditoria.html" target="_blank" class="btn btn-primary">↗ Abrir en Pantalla Completa</a>
+          </div>
+        </div>
+        <div class="doc-strip">
+          <span class="doc-strip-label">Documentos del proyecto:</span>
+          <a class="doc-chip" href="ProyectoIAGrupo2/Proyecto_Grupo2_Auditoria.html" target="_blank">🌐 Proyecto_Grupo2_Auditoria.html</a>
+          <a class="doc-chip" href="ProyectoIAGrupo2/Proyecto_Grupo2_Auditoria.ipynb" download>🪐 Proyecto_Grupo2_Auditoria.ipynb</a>
+          <a class="doc-chip" href="ProyectoIAGrupo2/dss_auditoria.py" download>🐍 dss_auditoria.py</a>
+          <a class="doc-chip" href="ProyectoIAGrupo2/modelo_auditoria.joblib" download>🧠 modelo_auditoria.joblib</a>
+          <a class="doc-chip" href="ProyectoIAGrupo2/README.md" target="_blank">📘 README.md</a>
+          <a class="doc-chip" href="https://proyectoterminado.streamlit.app/" target="_blank" rel="noopener">🚀 App en línea (Streamlit)</a>
+        </div>
+        <div class="iframe-wrapper">
+          <iframe id="frame-grupo2" src="ProyectoIAGrupo2/Proyecto_Grupo2_Auditoria.html" title="Proyecto Grupo 2 Reporte"></iframe>
         </div>
       </div>
     </section>
@@ -1704,6 +1769,43 @@
               <td>
                 <button class="btn btn-secondary" onclick="viewModal('readme_nosql')">Leer Guía</button>
               </td>
+            </tr>
+
+            <tr data-cat="html" data-text="grupo 2 auditoria html reporte proyecto isolation forest lof dbscan">
+              <td><div class="file-name-cell"><span class="file-icon">🌐</span><span>Proyecto_Grupo2_Auditoria.html</span></div></td>
+              <td>Proyecto Grupo 2</td>
+              <td><span class="type-badge type-html">HTML</span></td>
+              <td>—</td>
+              <td>Reporte del proyecto: pipeline, modelos, semáforo e impacto.</td>
+              <td><button class="btn btn-outline" onclick="switchTab('grupo2')">Ver en Visor</button></td>
+            </tr>
+
+            <tr data-cat="ipynb" data-text="grupo 2 auditoria notebook ipynb mongodb anomalias">
+              <td><div class="file-name-cell"><span class="file-icon">🪐</span><span>Proyecto_Grupo2_Auditoria.ipynb</span></div></td>
+              <td>Proyecto Grupo 2</td>
+              <td><span class="type-badge type-ipynb">IPYNB</span></td>
+              <td>—</td>
+              <td>Notebook con el análisis completo del Grupo 2.</td>
+              <td><a href="ProyectoIAGrupo2/Proyecto_Grupo2_Auditoria.ipynb" download class="btn btn-secondary">Descargar</a></td>
+            </tr>
+
+            <tr data-cat="nosql" data-text="grupo 2 dss auditoria py streamlit semaforo riesgo">
+              <td><div class="file-name-cell"><span class="file-icon">🐍</span><span>dss_auditoria.py</span></div></td>
+              <td>Proyecto Grupo 2</td>
+              <td><span class="type-badge type-py">PYTHON</span></td>
+              <td>—</td>
+              <td>Consola de Control y Semáforo de Riesgo (Streamlit).</td>
+              <td><a href="ProyectoIAGrupo2/dss_auditoria.py" download class="btn btn-secondary">Descargar</a>
+                <a href="https://proyectoterminado.streamlit.app/" target="_blank" rel="noopener" class="btn btn-primary">Abrir app</a></td>
+            </tr>
+
+            <tr data-cat="nosql data" data-text="grupo 2 modelo auditoria joblib">
+              <td><div class="file-name-cell"><span class="file-icon">🧠</span><span>modelo_auditoria.joblib</span></div></td>
+              <td>Proyecto Grupo 2</td>
+              <td><span class="type-badge type-joblib">JOBLIB</span></td>
+              <td>—</td>
+              <td>Artefacto con scaler, Isolation Forest, LOF y tablas de resumen.</td>
+              <td><a href="ProyectoIAGrupo2/modelo_auditoria.joblib" download class="btn btn-secondary">Descargar</a></td>
             </tr>
 
             <tr data-cat="doc" data-text="raiz readme md documentacion general repositorio github">
